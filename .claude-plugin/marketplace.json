@@ -1,0 +1,21 @@
+{
+  "name": "switch",
+  "owner": {
+    "name": "Untangling-Systems"
+  },
+  "metadata": {
+    "description": "AI-powered workflows for leading change using the Heath Brothers' Switch framework",
+    "version": "0.1.0"
+  },
+  "plugins": [
+    {
+      "name": "switch",
+      "description": "AI-powered workflows for leading change using the Heath Brothers' Switch framework. Diagnoses change challenges through the Rider/Elephant/Path lens and designs interventions that address all three.",
+      "author": {
+        "name": "Untangling-Systems"
+      },
+      "tags": ["change-management", "switch", "behavior-change", "organizational-change"],
+      "source": "./"
+    }
+  ]
+}
